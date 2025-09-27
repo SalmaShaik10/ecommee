@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Jersey+10&family=Merienda:wght@300..900&display=swap');
+
+        body{
+            background: url(https://t3.ftcdn.net/jpg/06/32/90/44/360_F_632904407_iPLi90WdjZ0oKAeRiL98gEIeHIUtzWae.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            display: flex;
+            justify-content: flex-start; /* start from left */
+            align-items: center;
+            min-height: 100vh;
+        }
+        .box{
+            margin-left: 80px; /* 🔹 Move slightly to the right */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-radius: 15px;
+            border: 2px solid #ffffff80;
+            height: 500px;
+            width: 400px;
+            -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.6), rgba(255, 0, 100, 0.4)); 
+            box-shadow: 0px 6px 20px rgba(0,0,0,0.5);
+        }
+        .box img{
+            width: 100px;
+            height: 100px;
+            margin-bottom: 2%;
+        }
+        h1{
+            font-size: 50px;
+            background: linear-gradient(#ffcc00, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: bold;
+            font-family: "Merienda", cursive;
+        }
+        h3{
+            color: #ffcc00;
+            font-size: 32px;
+            margin-top: -5px;
+            font-family: "Jersey 10", sans-serif;
+            text-shadow: 1px 1px 8px black;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <img src="https://png.pngtree.com/png-vector/20220207/ourmid/pngtree-e-letter-logo-ecommerce-shop-store-design-png-image_4381099.png" alt="Logo">
+        <h1>BUYROUTE</h1>
+        <h3>Welcome's To You</h3>
+        <a href="{{url_for('index')}}"><button class="btn btn-primary">Shop Now</button></a><br>
+    </div>
+</body>
+</html>
